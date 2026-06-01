@@ -1,36 +1,24 @@
 import Navigation from "@/components/Navigation";
-import HeroSection from "@/components/HeroSection";
-import StatsSection from "@/components/StatsSection";
-import FeaturedListings from "@/components/FeaturedListings";
-import BuySection from "@/components/BuySection";
-import SellSection from "@/components/SellSection";
-import IndustriesSection from "@/components/IndustriesSection";
-import ValuationTool from "@/components/ValuationTool";
-import DealProcess from "@/components/DealProcess";
-import SuccessStories from "@/components/SuccessStories";
-import InvestorNetwork from "@/components/InvestorNetwork";
-import InsightsHub from "@/components/InsightsHub";
+import Hero from "@/components/Hero";
+import Services from "@/components/Services";
+import Listings from "@/components/Listings";
+import Process from "@/components/Process";
+import Valuation from "@/components/Valuation";
 import Testimonials from "@/components/Testimonials";
-import ContactSection from "@/components/ContactSection";
+import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-[#020617]">
+    <main className="min-h-screen" style={{ backgroundColor: "#080C14" }}>
       <Navigation />
-      <HeroSection />
-      <StatsSection />
-      <FeaturedListings />
-      <BuySection />
-      <SellSection />
-      <IndustriesSection />
-      <ValuationTool />
-      <DealProcess />
-      <SuccessStories />
-      <InvestorNetwork />
-      <InsightsHub />
+      <Hero />
+      <Services />
+      <Listings />
+      <Process />
+      <Valuation />
       <Testimonials />
-      <ContactSection />
+      <Contact />
       <Footer />
     </main>
   );

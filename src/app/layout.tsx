@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import "./globals.css";
-import LoadingScreen from "@/components/LoadingScreen";
 
 export const metadata: Metadata = {
   title: "CSTONE — Scotland's Premier Business Acquisition Network",
@@ -74,8 +73,7 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
         />
       </head>
-      <body className="min-h-full bg-[#020617] text-white antialiased overflow-x-hidden">
-        <LoadingScreen />
+      <body className="min-h-full bg-[#080C14] text-white antialiased overflow-x-hidden">
         {children}
       </body>
     </html>
