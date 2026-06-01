@@ -8,19 +8,19 @@ const benefits = [
     icon: Shield,
     title: "Verified Opportunities",
     description: "Every listing is verified and qualified before reaching our platform.",
-    color: "#2563EB",
+    color: "#C9A96E",
   },
   {
     icon: Lock,
     title: "Confidential Listings",
     description: "Access sensitive business information protected by signed NDAs.",
-    color: "#38BDF8",
+    color: "#C9A96E",
   },
   {
     icon: Search,
     title: "Professional Due Diligence",
     description: "Our team supports your entire due diligence process from day one.",
-    color: "#00E5FF",
+    color: "#D4AF37",
   },
   {
     icon: Users,
@@ -59,14 +59,14 @@ export default function BuySection() {
       <div
         className="absolute inset-0 opacity-20"
         style={{
-          backgroundImage: `linear-gradient(rgba(37, 99, 235, 0.04) 1px, transparent 1px), linear-gradient(90deg, rgba(37, 99, 235, 0.04) 1px, transparent 1px)`,
+          backgroundImage: `linear-gradient(rgba(201, 169, 110, 0.04) 1px, transparent 1px), linear-gradient(90deg, rgba(201, 169, 110, 0.04) 1px, transparent 1px)`,
           backgroundSize: "60px 60px",
         }}
       />
       <div
         className="absolute right-0 top-0 w-96 h-96 rounded-full opacity-10 pointer-events-none"
         style={{
-          background: "radial-gradient(circle, rgba(37,99,235,0.4), transparent)",
+          background: "radial-gradient(circle, rgba(201,169,110,0.4), transparent)",
           transform: "translate(30%, -30%)",
         }}
       />
@@ -80,7 +80,7 @@ export default function BuySection() {
             viewport={{ once: true }}
             transition={{ duration: 0.7 }}
           >
-            <div className="text-sm font-semibold tracking-widest uppercase mb-3" style={{ color: "#38BDF8" }}>
+            <div className="text-sm font-semibold tracking-widest uppercase mb-3" style={{ color: "#C9A96E" }}>
               For Buyers
             </div>
             <h2
@@ -91,7 +91,7 @@ export default function BuySection() {
               <br />
               <span
                 style={{
-                  background: "linear-gradient(135deg, #2563EB, #00E5FF)",
+                  background: "linear-gradient(135deg, #C9A96E, #D4AF37)",
                   WebkitBackgroundClip: "text",
                   WebkitTextFillColor: "transparent",
                   backgroundClip: "text",
@@ -110,8 +110,8 @@ export default function BuySection() {
             <div
               className="flex items-center gap-4 mb-10 p-5 rounded-2xl"
               style={{
-                background: "rgba(37,99,235,0.06)",
-                border: "1px solid rgba(37,99,235,0.15)",
+                background: "rgba(201,169,110,0.06)",
+                border: "1px solid rgba(201,169,110,0.15)",
               }}
             >
               {steps.map((step, i) => (
@@ -120,7 +120,7 @@ export default function BuySection() {
                     <div
                       className="w-12 h-12 rounded-full flex items-center justify-center text-sm font-bold mb-1"
                       style={{
-                        background: "linear-gradient(135deg, #2563EB, #00E5FF)",
+                        background: "linear-gradient(135deg, #C9A96E, #D4AF37)",
                         color: "#fff",
                       }}
                     >
@@ -129,7 +129,7 @@ export default function BuySection() {
                     <span className="text-xs font-medium text-white">{step.label}</span>
                   </div>
                   {i < steps.length - 1 && (
-                    <ArrowRight size={16} className="mb-4" style={{ color: "#38BDF8" }} />
+                    <ArrowRight size={16} className="mb-4" style={{ color: "#C9A96E" }} />
                   )}
                 </div>
               ))}
@@ -138,8 +138,9 @@ export default function BuySection() {
             <button
               className="flex items-center gap-2 px-8 py-4 rounded-xl text-white font-bold transition-all duration-200 hover:scale-105"
               style={{
-                background: "linear-gradient(135deg, #2563EB, #0EA5E9)",
-                boxShadow: "0 0 30px rgba(37,99,235,0.3)",
+                background: "linear-gradient(135deg, #C9A96E, #D4AF37)",
+                color: "#080C14",
+                boxShadow: "0 0 30px rgba(201,169,110,0.3)",
               }}
             >
               Start Acquisition Search

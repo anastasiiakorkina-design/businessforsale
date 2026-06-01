@@ -16,7 +16,7 @@ const industries = [
     name: "Technology",
     listings: 62,
     insight: "Scotland's tech sector growing at 18% YoY; SaaS multiples at premium",
-    color: "#2563EB",
+    color: "#64748B",
     size: "large",
   },
   {
@@ -56,7 +56,7 @@ const industries = [
     name: "Prof. Services",
     listings: 27,
     insight: "Recurring professional practices attracting strong multiples",
-    color: "#38BDF8",
+    color: "#94A3B8",
     size: "small",
   },
   {
@@ -106,7 +106,7 @@ export default function IndustriesSection() {
     <section
       id="industries"
       className="py-24 lg:py-32 relative"
-      style={{ backgroundColor: "#0F172A" }}
+      style={{ backgroundColor: "#0D1321" }}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div
@@ -116,7 +116,7 @@ export default function IndustriesSection() {
           transition={{ duration: 0.6 }}
           className="text-center mb-16"
         >
-          <div className="text-sm font-semibold tracking-widest uppercase mb-3" style={{ color: "#38BDF8" }}>
+          <div className="text-sm font-semibold tracking-widest uppercase mb-3" style={{ color: "#C9A96E" }}>
             Sector Coverage
           </div>
           <h2
@@ -127,7 +127,7 @@ export default function IndustriesSection() {
             <br />
             <span
               style={{
-                background: "linear-gradient(135deg, #2563EB, #00E5FF)",
+                background: "linear-gradient(135deg, #C9A96E, #D4AF37)",
                 WebkitBackgroundClip: "text",
                 WebkitTextFillColor: "transparent",
                 backgroundClip: "text",

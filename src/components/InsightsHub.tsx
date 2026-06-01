@@ -19,7 +19,7 @@ const featuredArticle = {
 const sideArticles = [
   {
     category: "Valuation",
-    categoryColor: "#2563EB",
+    categoryColor: "#C9A96E",
     title: "How To Value Your Business in 2024",
     excerpt: "EBITDA multiples, revenue multiples, and the factors that move the needle in today's market.",
     readTime: "8 min read",
@@ -43,7 +43,7 @@ const sideArticles = [
 const bottomArticles = [
   {
     category: "Finance",
-    categoryColor: "#38BDF8",
+    categoryColor: "#E8D5B0",
     title: "Understanding Earnouts in Business Sales",
     excerpt: "How deferred consideration structures can maximise total deal value for sellers.",
     date: "Nov 2024",
@@ -77,7 +77,7 @@ export default function InsightsHub() {
       <div
         className="absolute inset-0 opacity-20"
         style={{
-          backgroundImage: `linear-gradient(rgba(37, 99, 235, 0.02) 1px, transparent 1px), linear-gradient(90deg, rgba(37, 99, 235, 0.02) 1px, transparent 1px)`,
+          backgroundImage: `linear-gradient(rgba(201, 169, 110, 0.02) 1px, transparent 1px), linear-gradient(90deg, rgba(201, 169, 110, 0.02) 1px, transparent 1px)`,
           backgroundSize: "60px 60px",
         }}
       />
@@ -93,8 +93,8 @@ export default function InsightsHub() {
         >
           <div>
             <div className="flex items-center gap-2 mb-3">
-              <BookOpen size={16} style={{ color: "#38BDF8" }} />
-              <span className="text-sm font-semibold tracking-widest uppercase" style={{ color: "#38BDF8" }}>
+              <BookOpen size={16} style={{ color: "#C9A96E" }} />
+              <span className="text-sm font-semibold tracking-widest uppercase" style={{ color: "#C9A96E" }}>
                 Editorial
               </span>
             </div>
@@ -105,7 +105,7 @@ export default function InsightsHub() {
               Business{" "}
               <span
                 style={{
-                  background: "linear-gradient(135deg, #2563EB, #00E5FF)",
+                  background: "linear-gradient(135deg, #C9A96E, #D4AF37)",
                   WebkitBackgroundClip: "text",
                   WebkitTextFillColor: "transparent",
                   backgroundClip: "text",
@@ -117,7 +117,7 @@ export default function InsightsHub() {
           </div>
           <button
             className="flex items-center gap-2 text-sm font-medium transition-colors hover:text-white"
-            style={{ color: "#38BDF8" }}
+            style={{ color: "#C9A96E" }}
           >
             View All Insights <ArrowRight size={14} />
           </button>

@@ -15,13 +15,13 @@ const features = [
     icon: Globe,
     title: "Global Buyer Network",
     description: "1,200+ qualified buyers, PE firms and strategic acquirers",
-    color: "#2563EB",
+    color: "#C9A96E",
   },
   {
     icon: Lock,
     title: "Confidential Marketing",
     description: "Sell without your staff, customers or competitors knowing",
-    color: "#38BDF8",
+    color: "#E8D5B0",
   },
   {
     icon: Handshake,
@@ -63,7 +63,7 @@ export default function SellSection() {
       <div
         className="absolute right-1/4 top-0 w-72 h-72 rounded-full opacity-5 pointer-events-none"
         style={{
-          background: "radial-gradient(circle, rgba(37,99,235,0.6), transparent)",
+          background: "radial-gradient(circle, rgba(201,169,110,0.3), transparent)",
         }}
       />
 
@@ -145,7 +145,7 @@ export default function SellSection() {
                   <div
                     className="text-xl font-bold mb-0.5"
                     style={{
-                      background: "linear-gradient(135deg, #2563EB, #38BDF8)",
+                      background: "linear-gradient(135deg, #C9A96E, #D4AF37)",
                       WebkitBackgroundClip: "text",
                       WebkitTextFillColor: "transparent",
                       backgroundClip: "text",

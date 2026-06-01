@@ -12,7 +12,7 @@ const steps = [
     description:
       "We begin with a confidential, no-obligation meeting to understand your goals, timeline, and expectations. Our advisors conduct a preliminary review of your business and outline the optimal path to achieving your objectives.",
     timeline: "1–2 weeks",
-    color: "#2563EB",
+    color: "#C9A96E",
   },
   {
     number: "02",
@@ -21,7 +21,7 @@ const steps = [
     description:
       "Our certified valuation team conducts a comprehensive appraisal using EBITDA multiples, comparable transactions, and market conditions. You receive a detailed valuation report with supporting analysis.",
     timeline: "2–4 weeks",
-    color: "#38BDF8",
+    color: "#C9A96E",
   },
   {
     number: "03",
@@ -30,7 +30,7 @@ const steps = [
     description:
       "We create a compelling Information Memorandum and approach our network of 1,200+ qualified buyers under NDA. Your business is marketed discreetly — no public advertising, no staff knowledge.",
     timeline: "Ongoing",
-    color: "#00E5FF",
+    color: "#D4AF37",
   },
   {
     number: "04",
@@ -73,7 +73,7 @@ export default function DealProcess() {
       <div
         className="absolute inset-0 opacity-20"
         style={{
-          backgroundImage: `linear-gradient(rgba(37, 99, 235, 0.03) 1px, transparent 1px), linear-gradient(90deg, rgba(37, 99, 235, 0.03) 1px, transparent 1px)`,
+          backgroundImage: `linear-gradient(rgba(201, 169, 110, 0.03) 1px, transparent 1px), linear-gradient(90deg, rgba(201, 169, 110, 0.03) 1px, transparent 1px)`,
           backgroundSize: "60px 60px",
         }}
       />
@@ -86,7 +86,7 @@ export default function DealProcess() {
           transition={{ duration: 0.6 }}
           className="text-center mb-16"
         >
-          <div className="text-sm font-semibold tracking-widest uppercase mb-3" style={{ color: "#38BDF8" }}>
+          <div className="text-sm font-semibold tracking-widest uppercase mb-3" style={{ color: "#C9A96E" }}>
             How We Work
           </div>
           <h2
@@ -96,7 +96,7 @@ export default function DealProcess() {
             Our{" "}
             <span
               style={{
-                background: "linear-gradient(135deg, #2563EB, #00E5FF)",
+                background: "linear-gradient(135deg, #C9A96E, #D4AF37)",
                 WebkitBackgroundClip: "text",
                 WebkitTextFillColor: "transparent",
                 backgroundClip: "text",
@@ -113,12 +113,12 @@ export default function DealProcess() {
             {/* Connecting line */}
             <div
               className="absolute left-6 top-6 bottom-6 w-0.5"
-              style={{ background: "rgba(37,99,235,0.15)" }}
+              style={{ background: "rgba(201,169,110,0.15)" }}
             />
             {/* Active progress line */}
             <motion.div
               className="absolute left-6 top-6 w-0.5"
-              style={{ background: "linear-gradient(180deg, #2563EB, #00E5FF)" }}
+              style={{ background: "linear-gradient(180deg, #C9A96E, #D4AF37)" }}
               animate={{ height: `${((activeStep + 1) / steps.length) * 100}%` }}
               transition={{ duration: 0.4 }}
             />

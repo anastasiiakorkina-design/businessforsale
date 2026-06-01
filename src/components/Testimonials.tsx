@@ -23,7 +23,7 @@ const testimonials = [
     location: "Glasgow",
     deal: "Acquisition: £2.2M",
     initials: "SK",
-    color: "#2563EB",
+    color: "#C9A96E",
   },
   {
     quote:
@@ -53,7 +53,7 @@ const testimonials = [
     location: "Dundee",
     deal: "Sale: £4.1M",
     initials: "DH",
-    color: "#38BDF8",
+    color: "#E8D5B0",
   },
 ];
 
@@ -95,7 +95,7 @@ export default function Testimonials() {
       <div
         className="absolute inset-0"
         style={{
-          background: "radial-gradient(ellipse 70% 50% at 50% 50%, rgba(37,99,235,0.04) 0%, transparent 70%)",
+          background: "radial-gradient(ellipse 70% 50% at 50% 50%, rgba(201,169,110,0.04) 0%, transparent 70%)",
         }}
       />
 
@@ -108,7 +108,7 @@ export default function Testimonials() {
           transition={{ duration: 0.6 }}
           className="text-center mb-16"
         >
-          <div className="text-sm font-semibold tracking-widest uppercase mb-3" style={{ color: "#38BDF8" }}>
+          <div className="text-sm font-semibold tracking-widest uppercase mb-3" style={{ color: "#E8D5B0" }}>
             Client Reviews
           </div>
           <h2
@@ -118,7 +118,7 @@ export default function Testimonials() {
             What Our{" "}
             <span
               style={{
-                background: "linear-gradient(135deg, #2563EB, #00E5FF)",
+                background: "linear-gradient(135deg, #C9A96E, #D4AF37)",
                 WebkitBackgroundClip: "text",
                 WebkitTextFillColor: "transparent",
                 backgroundClip: "text",

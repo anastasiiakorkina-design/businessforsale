@@ -4,25 +4,25 @@ import { motion } from "framer-motion";
 import { ArrowRight, Lock } from "lucide-react";
 
 const investorTypes = [
-  { label: "Entrepreneurs", count: "210+", color: "#2563EB", x: 50, y: 30 },
+  { label: "Entrepreneurs", count: "210+", color: "#C9A96E", x: 50, y: 30 },
   { label: "Private Equity Firms", count: "45+", color: "#D4AF37", x: 75, y: 50 },
   { label: "Family Offices", count: "38+", color: "#10B981", x: 25, y: 55 },
   { label: "Corporate Buyers", count: "120+", color: "#A78BFA", x: 60, y: 75 },
-  { label: "Strategic Acquirers", count: "95+", color: "#38BDF8", x: 35, y: 25 },
+  { label: "Strategic Acquirers", count: "95+", color: "#E8D5B0", x: 35, y: 25 },
   { label: "Acquisition Entrepreneurs", count: "342+", color: "#F59E0B", x: 80, y: 75 },
 ];
 
 // SVG network visualization
 function NetworkVisualization() {
   const nodes = [
-    { cx: 200, cy: 150, r: 8, color: "#2563EB" },
+    { cx: 200, cy: 150, r: 8, color: "#C9A96E" },
     { cx: 350, cy: 80, r: 12, color: "#D4AF37" },
     { cx: 480, cy: 200, r: 6, color: "#10B981" },
     { cx: 100, cy: 280, r: 10, color: "#A78BFA" },
-    { cx: 300, cy: 300, r: 14, color: "#38BDF8" },
+    { cx: 300, cy: 300, r: 14, color: "#E8D5B0" },
     { cx: 420, cy: 350, r: 7, color: "#F59E0B" },
     { cx: 600, cy: 150, r: 9, color: "#EF4444" },
-    { cx: 550, cy: 320, r: 11, color: "#2563EB" },
+    { cx: 550, cy: 320, r: 11, color: "#C9A96E" },
     { cx: 150, cy: 400, r: 6, color: "#D4AF37" },
     { cx: 250, cy: 180, r: 8, color: "#10B981" },
   ];
@@ -46,7 +46,7 @@ function NetworkVisualization() {
           y1={nodes[a].cy}
           x2={nodes[b].cx}
           y2={nodes[b].cy}
-          stroke="rgba(37,99,235,0.15)"
+          stroke="rgba(201,169,110,0.15)"
           strokeWidth="1"
           initial={{ pathLength: 0, opacity: 0 }}
           whileInView={{ pathLength: 1, opacity: 1 }}
@@ -98,14 +98,14 @@ export default function InvestorNetwork() {
       <div
         className="absolute inset-0 opacity-30"
         style={{
-          backgroundImage: `linear-gradient(rgba(37, 99, 235, 0.03) 1px, transparent 1px), linear-gradient(90deg, rgba(37, 99, 235, 0.03) 1px, transparent 1px)`,
+          backgroundImage: `linear-gradient(rgba(201, 169, 110, 0.03) 1px, transparent 1px), linear-gradient(90deg, rgba(201, 169, 110, 0.03) 1px, transparent 1px)`,
           backgroundSize: "60px 60px",
         }}
       />
       <div
         className="absolute inset-0"
         style={{
-          background: "radial-gradient(ellipse 60% 60% at 50% 50%, rgba(37,99,235,0.05) 0%, transparent 70%)",
+          background: "radial-gradient(ellipse 60% 60% at 50% 50%, rgba(201,169,110,0.04) 0%, transparent 70%)",
         }}
       />
 
@@ -245,7 +245,7 @@ export default function InvestorNetwork() {
                   <div
                     className="text-3xl font-black"
                     style={{
-                      background: "linear-gradient(135deg, #2563EB, #00E5FF)",
+                      background: "linear-gradient(135deg, #C9A96E, #D4AF37)",
                       WebkitBackgroundClip: "text",
                       WebkitTextFillColor: "transparent",
                       backgroundClip: "text",

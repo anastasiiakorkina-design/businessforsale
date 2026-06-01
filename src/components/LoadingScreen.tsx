@@ -42,7 +42,7 @@ export default function LoadingScreen() {
           <div
             className="absolute inset-0 opacity-20"
             style={{
-              backgroundImage: `linear-gradient(rgba(37, 99, 235, 0.1) 1px, transparent 1px), linear-gradient(90deg, rgba(37, 99, 235, 0.1) 1px, transparent 1px)`,
+              backgroundImage: `linear-gradient(rgba(201, 169, 110, 0.06) 1px, transparent 1px), linear-gradient(90deg, rgba(201, 169, 110, 0.06) 1px, transparent 1px)`,
               backgroundSize: "60px 60px",
             }}
           />
@@ -51,7 +51,7 @@ export default function LoadingScreen() {
           <div
             className="absolute inset-0"
             style={{
-              background: "radial-gradient(ellipse at center, rgba(37, 99, 235, 0.08) 0%, transparent 70%)",
+              background: "radial-gradient(ellipse at center, rgba(201, 169, 110, 0.05) 0%, transparent 70%)",
             }}
           />
 
@@ -122,7 +122,7 @@ export default function LoadingScreen() {
                   className="h-full rounded-full transition-all duration-100"
                   style={{
                     width: `${progress}%`,
-                    background: "linear-gradient(90deg, #2563EB, #00E5FF)",
+                    background: "linear-gradient(90deg, #C9A96E, #D4AF37)",
                   }}
                 />
               </div>

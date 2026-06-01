@@ -64,7 +64,7 @@ const listings = [
     name: "Technology SaaS Platform",
     confidential: false,
     industry: "Technology",
-    industryColor: "#2563EB",
+    industryColor: "#64748B",
     location: "Edinburgh",
     revenue: "£890K",
     ebitda: "£312K",
@@ -75,7 +75,7 @@ const listings = [
       "Strategic acquisition target for multiple software groups",
     ],
     badge: "TECH",
-    badgeColor: "#2563EB",
+    badgeColor: "#64748B",
   },
   {
     id: 5,
@@ -170,7 +170,7 @@ export default function FeaturedListings() {
     <section
       id="listings"
       className="py-24 lg:py-32 relative"
-      style={{ backgroundColor: "#020617" }}
+      style={{ backgroundColor: "#080C14" }}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
@@ -182,7 +182,7 @@ export default function FeaturedListings() {
           className="flex flex-col lg:flex-row lg:items-end justify-between mb-12 gap-6"
         >
           <div>
-            <div className="text-sm font-semibold tracking-widest uppercase mb-3" style={{ color: "#38BDF8" }}>
+            <div className="text-sm font-semibold tracking-widest uppercase mb-3" style={{ color: "#C9A96E" }}>
               Acquisition Marketplace
             </div>
             <h2
@@ -193,7 +193,7 @@ export default function FeaturedListings() {
               <br />
               <span
                 style={{
-                  background: "linear-gradient(135deg, #2563EB, #00E5FF)",
+                  background: "linear-gradient(135deg, #C9A96E, #D4AF37)",
                   WebkitBackgroundClip: "text",
                   WebkitTextFillColor: "transparent",
                   backgroundClip: "text",
@@ -205,7 +205,7 @@ export default function FeaturedListings() {
           </div>
           <button
             className="flex items-center gap-2 text-sm font-medium transition-colors hover:text-white"
-            style={{ color: "#38BDF8" }}
+            style={{ color: "#C9A96E" }}
           >
             View All Listings <ChevronRight size={14} />
           </button>
@@ -267,9 +267,9 @@ export default function FeaturedListings() {
                   border: "1px solid rgba(255,255,255,0.06)",
                 }}
                 whileHover={{
-                  borderColor: "rgba(37,99,235,0.4)",
+                  borderColor: "rgba(201,169,110,0.4)",
                   scale: 1.01,
-                  boxShadow: "0 0 40px rgba(37,99,235,0.1)",
+                  boxShadow: "0 0 40px rgba(201,169,110,0.08)",
                 }}
               >
                 {/* Top row */}
@@ -300,7 +300,7 @@ export default function FeaturedListings() {
 
                 {/* Location */}
                 <div className="flex items-center gap-1.5 text-sm" style={{ color: "#94A3B8" }}>
-                  <MapPin size={13} style={{ color: "#38BDF8" }} />
+                  <MapPin size={13} style={{ color: "#C9A96E" }} />
                   {listing.location}, Scotland
                 </div>
 
@@ -356,9 +356,9 @@ export default function FeaturedListings() {
                   <button
                     className="flex-1 flex items-center justify-center gap-1.5 py-2.5 rounded-xl text-sm font-semibold transition-all duration-200 hover:scale-105"
                     style={{
-                      background: "rgba(37,99,235,0.1)",
-                      border: "1px solid rgba(37,99,235,0.3)",
-                      color: "#38BDF8",
+                      background: "rgba(201,169,110,0.08)",
+                      border: "1px solid rgba(201,169,110,0.25)",
+                      color: "#C9A96E",
                     }}
                   >
                     <FileText size={13} />
@@ -367,7 +367,8 @@ export default function FeaturedListings() {
                   <button
                     className="flex-1 flex items-center justify-center gap-1.5 py-2.5 rounded-xl text-sm font-semibold transition-all duration-200 hover:scale-105"
                     style={{
-                      background: "linear-gradient(135deg, #2563EB, #0EA5E9)",
+                      background: "linear-gradient(135deg, #C9A96E, #D4AF37)",
+                      color: "#080C14",
                     }}
                   >
                     <Eye size={13} />
@@ -395,7 +396,7 @@ export default function FeaturedListings() {
                 setPriceFilter(priceRanges[0]);
               }}
               className="text-sm"
-              style={{ color: "#38BDF8" }}
+              style={{ color: "#C9A96E" }}
             >
               Clear all filters
             </button>
@@ -412,8 +413,8 @@ export default function FeaturedListings() {
           <button
             className="px-8 py-4 rounded-xl text-white font-bold transition-all duration-200 hover:scale-105"
             style={{
-              background: "rgba(37,99,235,0.1)",
-              border: "1px solid rgba(37,99,235,0.3)",
+              background: "rgba(201,169,110,0.08)",
+              border: "1px solid rgba(201,169,110,0.25)",
             }}
           >
             View All 500+ Listings

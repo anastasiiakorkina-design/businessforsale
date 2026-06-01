@@ -50,7 +50,7 @@ function formatCurrency(val: number): string {
 function getMarketPosition(multiple: number): { label: string; color: string; pct: number } {
   if (multiple < 3) return { label: "Below Market", color: "#EF4444", pct: 20 };
   if (multiple < 4.5) return { label: "Average", color: "#F59E0B", pct: 45 };
-  if (multiple < 6) return { label: "Strong", color: "#38BDF8", pct: 70 };
+  if (multiple < 6) return { label: "Strong", color: "#C9A96E", pct: 70 };
   return { label: "Premium", color: "#10B981", pct: 90 };
 }
 
@@ -106,7 +106,7 @@ export default function ValuationTool() {
       <div
         className="absolute inset-0 opacity-20"
         style={{
-          backgroundImage: `linear-gradient(rgba(37, 99, 235, 0.03) 1px, transparent 1px), linear-gradient(90deg, rgba(37, 99, 235, 0.03) 1px, transparent 1px)`,
+          backgroundImage: `linear-gradient(rgba(201, 169, 110, 0.03) 1px, transparent 1px), linear-gradient(90deg, rgba(201, 169, 110, 0.03) 1px, transparent 1px)`,
           backgroundSize: "60px 60px",
         }}
       />
@@ -119,7 +119,7 @@ export default function ValuationTool() {
           transition={{ duration: 0.6 }}
           className="text-center mb-16"
         >
-          <div className="text-sm font-semibold tracking-widest uppercase mb-3" style={{ color: "#38BDF8" }}>
+          <div className="text-sm font-semibold tracking-widest uppercase mb-3" style={{ color: "#C9A96E" }}>
             Free Tool
           </div>
           <h2
@@ -333,7 +333,7 @@ export default function ValuationTool() {
                 <div
                   className="text-2xl font-bold"
                   style={{
-                    background: "linear-gradient(135deg, #2563EB, #38BDF8)",
+                    background: "linear-gradient(135deg, #C9A96E, #D4AF37)",
                     WebkitBackgroundClip: "text",
                     WebkitTextFillColor: "transparent",
                     backgroundClip: "text",

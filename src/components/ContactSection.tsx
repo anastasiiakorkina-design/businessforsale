@@ -10,14 +10,14 @@ const contactInfo = [
     label: "Phone",
     value: "+44 (0)131 XXX XXXX",
     sub: "Mon–Fri 8am–7pm",
-    color: "#2563EB",
+    color: "#C9A96E",
   },
   {
     icon: Mail,
     label: "Email",
     value: "enquiries@cstone.co.uk",
     sub: "Typically respond same day",
-    color: "#38BDF8",
+    color: "#E8D5B0",
   },
   {
     icon: MapPin,
@@ -70,14 +70,14 @@ export default function ContactSection() {
       <div
         className="absolute inset-0 opacity-20"
         style={{
-          backgroundImage: `linear-gradient(rgba(37, 99, 235, 0.03) 1px, transparent 1px), linear-gradient(90deg, rgba(37, 99, 235, 0.03) 1px, transparent 1px)`,
+          backgroundImage: `linear-gradient(rgba(201, 169, 110, 0.03) 1px, transparent 1px), linear-gradient(90deg, rgba(201, 169, 110, 0.03) 1px, transparent 1px)`,
           backgroundSize: "60px 60px",
         }}
       />
       <div
         className="absolute bottom-0 left-0 w-96 h-96 rounded-full opacity-10 pointer-events-none"
         style={{
-          background: "radial-gradient(circle, rgba(37,99,235,0.4), transparent)",
+          background: "radial-gradient(circle, rgba(201,169,110,0.2), transparent)",
           transform: "translate(-40%, 40%)",
         }}
       />
@@ -91,7 +91,7 @@ export default function ContactSection() {
           transition={{ duration: 0.6 }}
           className="text-center mb-16"
         >
-          <div className="text-sm font-semibold tracking-widest uppercase mb-3" style={{ color: "#38BDF8" }}>
+          <div className="text-sm font-semibold tracking-widest uppercase mb-3" style={{ color: "#E8D5B0" }}>
             Get In Touch
           </div>
           <h2
@@ -101,7 +101,7 @@ export default function ContactSection() {
             Begin Your{" "}
             <span
               style={{
-                background: "linear-gradient(135deg, #2563EB, #00E5FF)",
+                background: "linear-gradient(135deg, #C9A96E, #D4AF37)",
                 WebkitBackgroundClip: "text",
                 WebkitTextFillColor: "transparent",
                 backgroundClip: "text",
@@ -159,8 +159,8 @@ export default function ContactSection() {
             <div
               className="rounded-2xl p-5"
               style={{
-                background: "rgba(37,99,235,0.05)",
-                border: "1px solid rgba(37,99,235,0.15)",
+                background: "rgba(201,169,110,0.04)",
+                border: "1px solid rgba(201,169,110,0.15)",
               }}
             >
               <h4 className="font-bold text-white mb-2 text-sm">Our Advisory Team</h4>
@@ -337,10 +337,11 @@ export default function ContactSection() {
 
                   <button
                     type="submit"
-                    className="w-full flex items-center justify-center gap-2 py-4 rounded-xl text-white font-bold transition-all duration-200 hover:scale-[1.02] hover:shadow-2xl"
+                    className="w-full flex items-center justify-center gap-2 py-4 rounded-xl font-bold transition-all duration-200 hover:scale-[1.02] hover:shadow-2xl"
                     style={{
-                      background: "linear-gradient(135deg, #2563EB, #0EA5E9)",
-                      boxShadow: "0 0 30px rgba(37,99,235,0.3)",
+                      background: "linear-gradient(135deg, #C9A96E, #D4AF37)",
+                      boxShadow: "0 0 30px rgba(201,169,110,0.3)",
+                      color: "#080C14",
                     }}
                   >
                     Submit Enquiry

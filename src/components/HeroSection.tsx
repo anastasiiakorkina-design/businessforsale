@@ -47,7 +47,7 @@ function ParticleCanvas() {
       ctx.clearRect(0, 0, canvas.width, canvas.height);
 
       // Draw grid
-      ctx.strokeStyle = "rgba(37, 99, 235, 0.04)";
+      ctx.strokeStyle = "rgba(201, 169, 110, 0.04)";
       ctx.lineWidth = 1;
       const gridSize = 60;
       for (let x = 0; x < canvas.width; x += gridSize) {
@@ -72,7 +72,7 @@ function ParticleCanvas() {
 
         ctx.beginPath();
         ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
-        ctx.fillStyle = "rgba(56, 189, 248, 0.5)";
+        ctx.fillStyle = "rgba(201, 169, 110, 0.5)";
         ctx.fill();
       }
 
@@ -87,7 +87,7 @@ function ParticleCanvas() {
             ctx.beginPath();
             ctx.moveTo(particles[i].x, particles[i].y);
             ctx.lineTo(particles[j].x, particles[j].y);
-            ctx.strokeStyle = `rgba(37, 99, 235, ${alpha})`;
+            ctx.strokeStyle = `rgba(201, 169, 110, ${alpha})`;
             ctx.lineWidth = 1;
             ctx.stroke();
           }
@@ -138,13 +138,11 @@ function ScotlandSilhouette() {
     >
       <path
         d="M100 10 C120 15 145 20 155 35 C165 50 170 60 168 80 C166 100 175 115 170 130 C165 145 155 155 160 170 C165 185 170 195 160 210 C150 225 140 228 130 240 C120 252 115 265 100 275 C85 265 80 252 70 240 C60 228 50 225 40 210 C30 195 35 185 40 170 C45 155 35 145 30 130 C25 115 34 100 32 80 C30 60 35 50 45 35 C55 20 80 15 100 10Z"
-        fill="currentColor"
-        className="text-blue-400"
+        fill="#C9A96E"
       />
       <path
         d="M85 30 C90 25 110 25 115 30 C120 35 118 45 115 50 C112 55 105 58 100 58 C95 58 88 55 85 50 C82 45 80 35 85 30Z"
-        fill="currentColor"
-        className="text-blue-300"
+        fill="#E8D5B0"
         opacity="0.5"
       />
     </svg>
@@ -156,7 +154,7 @@ export default function HeroSection() {
     <section
       id="hero"
       className="relative min-h-screen flex flex-col justify-center overflow-hidden"
-      style={{ backgroundColor: "#020617" }}
+      style={{ backgroundColor: "#080C14" }}
     >
       <ParticleCanvas />
 
@@ -164,7 +162,7 @@ export default function HeroSection() {
       <div
         className="absolute inset-0 pointer-events-none"
         style={{
-          background: "radial-gradient(ellipse 80% 60% at 50% 40%, rgba(37,99,235,0.07) 0%, transparent 70%)",
+          background: "radial-gradient(ellipse 80% 60% at 50% 40%, rgba(201,169,110,0.05) 0%, transparent 70%)",
         }}
       />
 
@@ -212,16 +210,16 @@ export default function HeroSection() {
             <div
               className="flex items-center gap-2 px-3 py-1.5 rounded-full text-xs font-semibold tracking-wider uppercase"
               style={{
-                background: "rgba(37,99,235,0.1)",
-                border: "1px solid rgba(37,99,235,0.3)",
-                color: "#38BDF8",
+                background: "rgba(201,169,110,0.1)",
+                border: "1px solid rgba(201,169,110,0.3)",
+                color: "#C9A96E",
               }}
             >
               <span
                 className="w-1.5 h-1.5 rounded-full"
                 style={{
-                  backgroundColor: "#00E5FF",
-                  boxShadow: "0 0 8px #00E5FF",
+                  backgroundColor: "#D4AF37",
+                  boxShadow: "0 0 8px #D4AF37",
                 }}
               />
               Scotland&apos;s #1 Business Acquisition Platform
@@ -242,7 +240,7 @@ export default function HeroSection() {
             <br />
             <span
               style={{
-                background: "linear-gradient(135deg, #2563EB, #38BDF8, #00E5FF)",
+                background: "linear-gradient(135deg, #C9A96E, #D4AF37, #E8D5B0)",
                 WebkitBackgroundClip: "text",
                 WebkitTextFillColor: "transparent",
                 backgroundClip: "text",
@@ -278,8 +276,9 @@ export default function HeroSection() {
               onClick={() => document.querySelector("#listings")?.scrollIntoView({ behavior: "smooth" })}
               className="px-8 py-4 rounded-xl text-white font-bold text-base transition-all duration-200 hover:scale-105 hover:shadow-xl"
               style={{
-                background: "linear-gradient(135deg, #2563EB, #0EA5E9)",
-                boxShadow: "0 0 30px rgba(37,99,235,0.35)",
+                background: "linear-gradient(135deg, #C9A96E, #D4AF37)",
+                boxShadow: "0 0 30px rgba(201,169,110,0.35)",
+                color: "#080C14",
               }}
             >
               Browse Businesses
@@ -288,9 +287,9 @@ export default function HeroSection() {
               onClick={() => document.querySelector("#sell")?.scrollIntoView({ behavior: "smooth" })}
               className="px-8 py-4 rounded-xl font-bold text-base transition-all duration-200 hover:scale-105"
               style={{
-                border: "1px solid rgba(255,255,255,0.2)",
-                color: "#fff",
-                background: "rgba(255,255,255,0.04)",
+                border: "1px solid rgba(201,169,110,0.3)",
+                color: "#C9A96E",
+                background: "rgba(201,169,110,0.04)",
               }}
             >
               Sell Your Business
@@ -308,7 +307,7 @@ export default function HeroSection() {
               <div key={badge.text} className="flex items-center gap-2">
                 <badge.icon
                   size={14}
-                  style={{ color: "#38BDF8", flexShrink: 0 }}
+                  style={{ color: "#C9A96E", flexShrink: 0 }}
                 />
                 <span className="text-sm font-medium" style={{ color: "#94A3B8" }}>
                   {badge.text}
@@ -333,7 +332,7 @@ export default function HeroSection() {
           animate={{ y: [0, 8, 0] }}
           transition={{ duration: 1.5, repeat: Infinity }}
         >
-          <ChevronDown size={18} style={{ color: "#38BDF8" }} />
+          <ChevronDown size={18} style={{ color: "#C9A96E" }} />
         </motion.div>
       </motion.div>
     </section>

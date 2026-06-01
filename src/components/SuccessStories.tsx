@@ -36,7 +36,7 @@ const stories = [
   },
   {
     tag: "Technology",
-    tagColor: "#2563EB",
+    tagColor: "#64748B",
     title: "Technology Platform Acquisition",
     price: "£2.1M",
     excerpt:
@@ -46,8 +46,8 @@ const stories = [
       { icon: Users, label: "Buyer Type", value: "Strategic" },
       { icon: TrendingUp, label: "Multiple", value: "7.2x EBITDA" },
     ],
-    gradient: "from-blue-900/30 to-cyan-900/20",
-    border: "rgba(37, 99, 235, 0.2)",
+    gradient: "from-slate-900/30 to-slate-800/20",
+    border: "rgba(100, 116, 139, 0.2)",
   },
 ];
 
@@ -181,8 +181,8 @@ export default function SuccessStories() {
           transition={{ duration: 0.6 }}
           className="rounded-2xl p-8 lg:p-12 flex flex-col lg:flex-row items-center gap-8"
           style={{
-            background: "linear-gradient(135deg, rgba(37,99,235,0.08), rgba(15,23,42,0.8))",
-            border: "1px solid rgba(37,99,235,0.15)",
+            background: "linear-gradient(135deg, rgba(201,169,110,0.06), rgba(13,19,33,0.8))",
+            border: "1px solid rgba(201,169,110,0.15)",
           }}
         >
           {/* Play button */}
@@ -190,8 +190,8 @@ export default function SuccessStories() {
             <button
               className="w-20 h-20 rounded-full flex items-center justify-center transition-all duration-200 hover:scale-110"
               style={{
-                background: "linear-gradient(135deg, #2563EB, #00E5FF)",
-                boxShadow: "0 0 40px rgba(37,99,235,0.4)",
+                background: "linear-gradient(135deg, #C9A96E, #D4AF37)",
+                boxShadow: "0 0 40px rgba(201,169,110,0.4)",
               }}
             >
               <Play size={28} style={{ color: "#fff", marginLeft: "4px" }} fill="white" />

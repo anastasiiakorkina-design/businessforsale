@@ -12,7 +12,7 @@ const stats = [
     suffix: "+",
     label: "Businesses Listed",
     description: "Verified acquisition opportunities",
-    color: "#2563EB",
+    color: "#C9A96E",
   },
   {
     icon: CheckCircle,
@@ -20,7 +20,7 @@ const stats = [
     suffix: "+",
     label: "Deals Completed",
     description: "Successfully closed transactions",
-    color: "#38BDF8",
+    color: "#E8D5B0",
   },
   {
     icon: DollarSign,
@@ -38,7 +38,7 @@ const stats = [
     suffix: "+",
     label: "Active Buyers",
     description: "Qualified acquisition prospects",
-    color: "#00E5FF",
+    color: "#C9A96E",
   },
   {
     icon: Network,
@@ -57,13 +57,13 @@ export default function StatsSection() {
     <section
       id="stats"
       className="py-24 lg:py-32 relative overflow-hidden"
-      style={{ backgroundColor: "#0F172A" }}
+      style={{ backgroundColor: "#0D1321" }}
     >
       {/* Background decoration */}
       <div
         className="absolute inset-0 opacity-30"
         style={{
-          backgroundImage: `linear-gradient(rgba(37, 99, 235, 0.03) 1px, transparent 1px), linear-gradient(90deg, rgba(37, 99, 235, 0.03) 1px, transparent 1px)`,
+          backgroundImage: `linear-gradient(rgba(201, 169, 110, 0.03) 1px, transparent 1px), linear-gradient(90deg, rgba(201, 169, 110, 0.03) 1px, transparent 1px)`,
           backgroundSize: "60px 60px",
         }}
       />
@@ -87,14 +87,14 @@ export default function StatsSection() {
             <div
               className="flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-semibold"
               style={{
-                background: "rgba(0, 229, 255, 0.1)",
-                border: "1px solid rgba(0, 229, 255, 0.2)",
-                color: "#00E5FF",
+                background: "rgba(201, 169, 110, 0.1)",
+                border: "1px solid rgba(201, 169, 110, 0.2)",
+                color: "#C9A96E",
               }}
             >
               <span
                 className="w-1.5 h-1.5 rounded-full"
-                style={{ backgroundColor: "#00E5FF", animation: "pulse 2s infinite" }}
+                style={{ backgroundColor: "#C9A96E", animation: "pulse 2s infinite" }}
               />
               LIVE
             </div>
